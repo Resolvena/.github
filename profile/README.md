@@ -22,12 +22,12 @@ This organization holds everything that runs on **your** site, app or server. Th
 | Repository | What it is | Install |
 | --- | --- | --- |
 | [**resolvena-js**](https://github.com/Resolvena/resolvena-js) | The JavaScript SDK: [`@resolvena/messenger`](https://www.npmjs.com/package/@resolvena/messenger) for any site, with [`@resolvena/react`](https://www.npmjs.com/package/@resolvena/react) (React and Next.js), [`@resolvena/vue`](https://www.npmjs.com/package/@resolvena/vue) and [`@resolvena/nuxt`](https://www.npmjs.com/package/@resolvena/nuxt) | `npm i @resolvena/messenger` |
-| [**resolvena-wordpress**](https://github.com/Resolvena/resolvena-wordpress) | The WordPress plugin, WooCommerce included: one button connects the site, signed-in customers are introduced with proof, and the agent can find a customer's order | [Latest release](https://github.com/Resolvena/resolvena-wordpress/releases/latest) → Plugins → Upload |
-| [**resolvena-laravel**](https://github.com/Resolvena/resolvena-laravel) | The Laravel package: one Blade component, `<x-resolvena />`, with the signed-in user introduced with proof | `composer require resolvena/laravel`¹ |
+| [**resolvena-wordpress**](https://github.com/Resolvena/resolvena-wordpress) | The WordPress plugin, WooCommerce included: one button connects the site, signed-in customers are introduced with proof, and the agent can find a customer's order | [Releases](https://github.com/Resolvena/resolvena-wordpress/releases) → Plugins → Upload |
+| [**resolvena-laravel**](https://github.com/Resolvena/resolvena-laravel) | The Laravel package: one Blade component, `<x-resolvena />`, with the signed-in user introduced with proof | `composer require resolvena/laravel` |
 | [**resolvena-react-native**](https://github.com/Resolvena/resolvena-react-native) | The messenger inside a React Native or Expo app, over `react-native-webview` | `npm i @resolvena/react-native`¹ |
-| [**resolvena-flutter**](https://github.com/Resolvena/resolvena-flutter) | The messenger inside a Flutter app, full screen, over `webview_flutter` | `flutter pub add resolvena_flutter`¹ |
+| [**resolvena-flutter**](https://github.com/Resolvena/resolvena-flutter) | The messenger inside a Flutter app, full screen, over `webview_flutter` | `flutter pub add resolvena_flutter` |
 
-¹ First release on Packagist, npm and pub.dev is on its way. Until then, install from the repository.
+¹ First release on npm is on its way. Until then, install from the repository.
 
 Don't use a bundler? The script tag from _Settings → Install_ in your workspace works everywhere; every package here is a typed wrapper over exactly that tag.
 
